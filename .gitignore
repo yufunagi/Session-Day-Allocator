@@ -1,0 +1,28 @@
+# 環境設定（秘密情報・ローカル設定）
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 割当出力（再生成可能）
+assignment_result.csv
+assignment_summary.txt
+assignment_day_summary.csv
+assignment_report.html
+
+# テスト出力
+output/
+
+# 個人データを含むCSV（examples/ 以外）
+*.csv
+!examples/*.csv
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
