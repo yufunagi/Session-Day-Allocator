@@ -19,43 +19,32 @@ def _env_str(key: str, default: str) -> str:
 
 @dataclass(frozen=True)
 class Config:
-    # イベント表示名
     event_name: str
     report_subtitle: str
 
-    # 人数枠
     small_min: int
     small_max: int
     large_min: int
     large_max: int
 
-    # 理想人数（指導密度）
     target_small: int
     target_large: int
 
-    # 上限近接警告閾値
     near_cap_small: int
     near_cap_large: int
 
-    # 「余裕あり」判定の空き枠数
     density_headroom_good: int
 
-    # 単日参加者超過チェック対象日（空文字なら Phase 0 をスキップ）
-    overflow_check_day: str
-
-    # CSV 列名（Googleフォーム等のヘッダに合わせて変更可）
     csv_col_timestamp: str
     csv_col_email: str
     csv_col_days: str
     csv_col_note: str
     csv_col_invalid: str
 
-    # データ形式
     timestamp_format: str
     days_separator: str
     invalid_values: frozenset[str]
 
-    # 出力ファイル名
     output_result_csv: str
     output_summary_txt: str
     output_day_summary_csv: str
@@ -89,7 +78,6 @@ class Config:
             near_cap_small=_env_int("NEAR_CAP_SMALL", 14),
             near_cap_large=_env_int("NEAR_CAP_LARGE", 28),
             density_headroom_good=_env_int("DENSITY_HEADROOM_GOOD", 4),
-            overflow_check_day=_env_str("OVERFLOW_CHECK_DAY", ""),
             csv_col_timestamp=_env_str("CSV_COL_TIMESTAMP", "タイムスタンプ"),
             csv_col_email=_env_str("CSV_COL_EMAIL", "メールアドレス"),
             csv_col_days=_env_str("CSV_COL_DAYS", "参加可能な枠をすべてチェックしてください"),

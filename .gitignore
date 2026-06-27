@@ -3,8 +3,10 @@
 
 # Python
 __pycache__/
-*.py[cod]
 *.egg-info/
+session_day_allocator.egg-info/
+.pytest_cache/
+*.py[cod]
 .venv/
 venv/
 

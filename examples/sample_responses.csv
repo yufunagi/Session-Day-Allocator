@@ -1,8 +1,58 @@
-タイムスタンプ,メールアドレス,参加可能な枠をすべてチェックしてください,備考,解答無効化
-2026/6/26 18:12,user001@example.com,8月19日（水曜日）,,FALSE
-2026/6/26 18:12,user002@example.com,8月19日（水曜日）,,FALSE
-2026/6/26 18:13,user003@example.com,8月20日（木曜日）,,FALSE
-2026/6/26 18:13,user004@example.com,"8月19日（水曜日）, 8月20日（木曜日）",,FALSE
-2026/6/26 18:14,user005@example.com,"8月19日（水曜日）, 8月20日（木曜日）, 8月25日（火曜日）",,FALSE
-2026/6/26 18:15,user006@example.com,"8月25日（火曜日）, 8月26日（水曜日）, 8月27日（木曜日）",,FALSE
-2026/6/26 18:16,user007@example.com,"8月19日（水曜日）, 8月20日（木曜日）, 8月25日（火曜日）, 8月26日（水曜日）, 8月27日（木曜日）",,FALSE
+﻿タイムスタンプ,メールアドレス,参加可能な枠をすべてチェックしてください,備考,解答無効化
+2026/6/26 18:00,user001@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:01,user002@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:02,user003@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:03,user004@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:04,user005@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:05,user006@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:06,user007@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:07,user008@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:08,user009@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:09,user010@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:10,user011@example.com,8月19日（水曜日）,,FALSE
+2026/6/26 18:00,user012@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:01,user013@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:02,user014@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:03,user015@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:04,user016@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:05,user017@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:06,user018@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:07,user019@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:08,user020@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:09,user021@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:10,user022@example.com,8月20日（木曜日）,,FALSE
+2026/6/26 18:00,user023@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:01,user024@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:02,user025@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:03,user026@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:04,user027@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:05,user028@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:06,user029@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:07,user030@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:08,user031@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:09,user032@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:10,user033@example.com,8月25日（火曜日）,,FALSE
+2026/6/26 18:00,user034@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:01,user035@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:02,user036@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:03,user037@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:04,user038@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:05,user039@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:06,user040@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:07,user041@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:08,user042@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:09,user043@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:10,user044@example.com,8月26日（水曜日）,,FALSE
+2026/6/26 18:00,user045@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:01,user046@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:02,user047@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:03,user048@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:04,user049@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:05,user050@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:06,user051@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:07,user052@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:08,user053@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:09,user054@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 18:10,user055@example.com,8月27日（木曜日）,,FALSE
+2026/6/26 19:00,multi01@example.com,"8月19日（水曜日）, 8月20日（木曜日）, 8月25日（火曜日）",,FALSE
+2026/6/26 19:01,multi02@example.com,"8月19日（水曜日）, 8月20日（木曜日）, 8月25日（火曜日）, 8月26日（水曜日）, 8月27日（木曜日）",,FALSE
